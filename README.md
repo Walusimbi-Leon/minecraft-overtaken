@@ -136,5 +136,5 @@ I welcome messages about collaborations, reader feedback, partnerships, open-sou
 ---
 
 <div align="center">
-  <sub>Founded &amp; Maintained by <strong>Walusimbi Leon</strong> · Author &amp; Founder, SGSS Org · Kampala, Uganda</sub>
+  <sub>Founded &amp; Maintained by <strong>Walusimbi Leon</strong> · Author &amp; Founder, SGSS Org</sub>
 </div>
