@@ -1,0 +1,948 @@
+MISSION 11 — THE STRONGHOLD HUNT
+
+Difficulty: Hard
+
+Mission Briefing
+
+The Old Builders' greatest secret was not a building — it was a door.
+Somewhere beneath the eastern hills lies the stronghold, a buried
+fortress of stone and silverfish, and at its heart, a portal that no
+living builder has ever used. The way to find it is written in the
+world's own language: the Eye of Ender, which always flies toward the
+door. This mission is a hunt.
+
+Objective
+
+Craft 12 Eyes of Ender, track the stronghold from (700, 64, 100),
+enter it at (812, 34, 213), and clear and light its library.
+24 bookshelves must survive intact.
+
+Supplies
+
+- Ender pearls: 12
+- Blaze powder: 12
+- Bow: 1
+- Arrows: 32
+- Torches: 64
+- Cooked food: 32
+- Iron armor (full set): 1 set
+
+Coordinates
+
+- Hunt start: X 700, Y 64, Z 100
+- Stronghold staircase: X 812, Y 34, Z 213
+- Library floor (southwest corner): X 806, Y 32, Z 209
+- Library floor (northeast corner): X 817, Y 32, Z 216
+- Portal room (next mission): X 812, Y 30, Z 213
+
+The stronghold burrows through the hills at Y 30–40. The library sits
+12 blocks wide and 8 deep at Y 32, its bookshelves lining the walls.
+
+The Plan
+
+1. Craft the eyes. 12 ender pearls + 12 blaze powder = 12 Eyes of
+   Ender. (Blaze powder means a Nether trip for blaze rods — use your
+   Gate to Ember bunker as your base of operations.)
+2. Throw and follow. Stand at (700, 64, 100). Throw an Eye of Ender;
+   it floats toward the stronghold. Walk in that direction. When it
+   drops to the ground, pick it up, walk past it, throw again. Repeat.
+3. Watch it sink. The eyes will eventually fly down into the
+   hillside and shatter. Dig where they vanish. You are over the
+   stronghold.
+4. Find the stairs. Descend until you hit the stone-brick corridors
+   of the stronghold around Y 34. Locate the staircase at (812, 34, 213).
+5. Clear the library. Fight the silverfish in swarms — they burst
+   from mined stone brick, so break blocks with your sword ready. The
+   library is the largest room: high ceiling, double-decker bookshelves,
+   a ladder, and a chest with loot.
+6. Light and count. Torch every corner and aisle — 64 torches is
+   enough for the library and the corridors around it. Count the
+   bookshelves: 24 must remain. Do not break them. They are the
+   stronghold's last library, and they are older than the Old Builders
+   themselves.
+7. Report the door. In the room beneath the library, at (812, 30,
+   213), you will find the portal frame — the End Portal, unlit, waiting.
+   Leave it for Mission 12. Your mission here is done.
+
+Field Recon & Tactical Walkthrough
+
+Everything up to Mission 10 was visible above ground or reached by picking an honest coordinate. Mission 11 introduces true exploration: reading ancient clues dropped into the open sky to hunt down the hidden Stronghold buried beneath (812, 34, 213).
+
+Craft at least twelve to sixteen Eyes of Ender before stepping east—some Eyes shatter mid-flight after pointing your compass true, and you need extras left intact to fill the missing sockets of the ancient End Portal frame inside the stronghold itself. Use triangulation rather than blindly chasing a single toss across ocean after ocean: throw one Eye from an elevated bluff, record your exact (X, Z) angle, walk perpendicular roughly 250 to 300 blocks, and throw a second Eye. Where those two invisible rays intersect lies the subterranean stairwell leading downward toward the moss-covered library and stone portal chambers.
+
+When your Eye finally arcs steeply downward and vanishes directly into the grass, resist tunneling blindly down into darkness. Carve a safe spiral or double-wide staircase descending cautiously until mossy stone brick appears cleanly beneath your pickaxe. Carry three stacks of bright torches, a sturdy shield, milk or golden apples, and bright colored wool blocks (orange or red) to mark explored junctions! Strongholds twist through overlapping dead-end corridors, spiral libraries, flooded jail blocks, and silverfish-infested stone bricks—without a clear wool breadcrumb trail leading straight back to your entry stairs, even seasoned veterans spend an hour wandering through lookalike stone halls.
+
+When you locate the towering two-story Library at (812, 34, 213), light every balcony ledge thoroughly before stripping bookshelves or looting chests. The cobwebs hide crisp sightlines and skeleton archers lurk cleanly behind upper wooden banisters.
+
+Defense, Recovery & Field Lessons
+
+- Silverfish restraint: Notice subtle visual pauses while mining stone bricks—if a block breaks noticeably faster with a wooden or iron pickaxe than its neighbors, it is likely infested monster stone. Switch cleanly away from sweeping attacks so you do not awaken ten silverfish simultaneously inside a cramped hallway.
+- Portal room security: Once you hear lava bubbling softly and spot the mossy silverfish spawner sitting directly atop the portal stair, break the spawner first, seal every doorway behind sturdy oak doors or iron gates, and install a safe bed + chest base camp inside an adjacent stone alcove! Never fight the Ender Dragon unprepared with spawn hundreds of blocks away.
+- Frame audit: Inspect every single emerald-green frame block cleanly—some hold pre-installed Eyes already; count carefully so you bring the exact balance needed without backtracking over eight hundred blocks.
+
+Expanded Missionary Reflection
+
+Hunting a stronghold teaches discernment. The sky gives you only a brief flash of violet light drifting for three seconds before falling back toward the grass—never the whole roadmap at once. You toss an Eye, take fifty steady steps forward in faith, pause, and read the sign again. That rhythm mirrors every worthy calling: we are rarely handed the complete blueprint from spawn to summit. We are given just enough light for the next stretch of road—and the courage to walk until the ground finally opens beneath our boots.
+
+Success Checklist
+
+- 12 Eyes of Ender crafted and used
+- Stronghold entered at (812, 34, 213)
+- Library cleared of mobs and fully lit
+- 24 bookshelves intact
+- End Portal frame located and marked
+
+Missionary Note
+
+*The hunt is the ninth lesson: some doors cannot be built — they must be
+found. The Old Builders bricked over their greatest gate and forgot it,
+the way people bury what they fear to finish. The Eye of Ender does not
+lie; it flies toward what was hidden. Follow the truth of the world,
+even when it leads you underground.*
+
+MISSION 12 — THE END
+
+Difficulty: Hard
+
+Mission Briefing
+
+The portal at (812, 30, 213) opens onto the End: a black sky, an island
+of pale stone, and the Ender Dragon — the world's oldest tyrant, the
+reason the Old Builders sealed the door and fled. The missionary's
+commission does not stop at the edge of the map. It stops only when the
+tyrant falls. This is the mission the whole book has been building
+toward. Arm yourself, step through, and end the End.
+
+Objective
+
+Activate the End Portal at the stronghold, enter the End, **defeat the
+Ender Dragon, and return through the gateway with the dragon egg**.
+
+Supplies
+
+- Eyes of Ender: 12 (for the portal)
+- Bow: 1 (enchanted with Power if you have it)
+- Arrows: 128
+- Golden apples: 8
+- Water buckets: 3
+- End stone (bridging): 64
+- Diamond pickaxe: 1
+- Slow Falling potions: 3
+- Cooked food: 32
+
+Coordinates
+
+- Portal room (Overworld): X 812, Y 30, Z 213
+- Arrival platform (End): X 100, Y 50, Z 0
+- Central pillar ring: X 0–20 from center, Y 65–80, Z 0
+- Dragon egg (after victory): X 0, Y 65, Z 0
+- Return gateway: X 100, Y 50, Z 0
+
+The Plan
+
+1. Fill the frame. Place an Eye of Ender in each of the 12 frame
+   blocks around the portal at (812, 30, 213). The green fire lights.
+   Step back, then step through.
+2. Arrive. You stand on the obsidian platform at (100, 50, 0). The
+   dragon circles the island's central spire. Take a breath. This is
+   the moment the book promised.
+3. Destroy the crystals. The dragon cannot die while the end
+   crystals heal it. The crystals sit on obsidian pillars ringing the
+   island. Build up each pillar with end stone, break the crystal with
+   your pickaxe or a well-aimed arrow, and — critically — **break the
+   iron bars beneath it** or the dragon will re-heal. Protect yourself:
+   the dragon's fire breath and wing buffet are the real weapons.
+   Golden apples and the water buckets (for quick drops) are your
+   insurance.
+4. Drink, then bridge. When the crystals are gone, the dragon can
+   be hurt. Drink a Slow Falling potion before long descents. Bridge
+   across the void with end stone to reach the dragon as it perches on
+   the central spire at the ring's heart.
+5. Bring it down. Arrow after arrow, the dragon spirals lower. When
+   it perches on the spire, charge. Its health bar drains. Keep firing.
+6. Collect the egg. The dragon dies in a shower of light — and on
+   the spire at (0, 65, 0) rests the dragon egg, black as the old sky.
+   Mine the block beneath it carefully so it falls to a torch and
+   becomes an item. It is yours now.
+7. Return. The gateway at (100, 50, 0) opens. Step through, and the
+   Overworld rises around you: green, safe, and free. The tyrant of
+   the End has fallen, and the missionary who fell it stands in the
+   light.
+
+Field Recon & Tactical Walkthrough
+
+Stepping into the swirling starfield of the End at (812, 30, 213) brings you face-to-face with the dragon that haunted every horizon of the old tales. Yet the End battle is not won by frantic button-mashing—it is won by methodical dismantling.
+
+Verify your assault kit before setting foot over the obsidian lip: a Power-enchanted bow with Infinity or two full arrow stacks, a carved pumpkin (optional backup if Endermen eye-contact troubles you), a water bucket for emergency drop landings and clearing stalking Endermen safely around your boots, six to ten empty glass bottles to collect sizzling purple Dragon's Breath for lingering potions, golden apples, building blocks (cobblestone/end stone), and slow-falling potions if brewed! Slow Falling turns the dragon's terrifying sky-launch attacks from instant fatal falls into gentle, calm floating glides where you line up bow shots effortlessly mid-air.
+
+The moment you spawn onto the obsidian entry pad, check immediately whether you are buried under end stone or floating over open void. Bridge cleanly onto the main island surface and drop your emergency water puddle nearby. Never swing at the dragon while any End Crystal still gleams atop the obsidian pillars—those crystals heal her continuously, turning a crisp ten-minute duel into an exhausting stalemate. Clear uncaged pillars accurately from ground level with crisp bow shots first, then pillar cleanly upward beside iron-caged spires (or crouch around the cage lip swinging through the bottom opening!) to shatter the caged crystals safely. Standing behind iron bars protects you from dragon sweep attacks, though keep one water bucket primed underneath in case a wing buffet shoves you clear off the rim.
+
+Once all ten crystals lie shattered and dark smoke thins, wait calmly beneath the central bedrock fountain. Whenever the dragon settles onto the perch to hiss purple flame, strike fiercely along her snout and neck with your strongest sword until the skies finally shatter into golden light and XP rain.
+
+Defense, Recovery & Field Lessons
+
+- Enderman etiquette: Keep your camera angled slightly downward toward the ground while running between pillars. Looking at the dragon's silhouette is safe; brushing your crosshair across an Enderman's eyes pulls ten angry teleporters straight onto your heels.
+- Breath harvest: Toss aside panic when purple clouds pool across the dust—step cleanly along the outer cloud rim holding empty glass bottles to siphon Dragon's Breath safely with minimal damage.
+- Dragon Egg care: Never mine the prize egg directly! Punch it once so it teleports aside, slide a torch two blocks underneath the stone it rests upon, and drop the egg softly onto the flame to claim it intact forever.
+
+Expanded Missionary Reflection
+
+The End looks invincible only while its healing towers still stand untouched against the void sky. Watch closely how often fear works the exact same way: what drains our strength is rarely the loud dragon roaring overhead, but the hidden crystals quietly feeding it from high pillars we never dared climb. Dismantle the supports patiently, one steady shot at a time, keep your boots planted near calm water, and watch even the oldest darkness unravel cleanly into bright falling light.
+
+Success Checklist
+
+- Portal activated with 12 eyes
+- All end crystals destroyed
+- Ender Dragon defeated
+- Dragon egg collected at (0, 65, 0)
+- Returned alive through the gateway at (100, 50, 0)
+
+Missionary Note
+
+*The End is the tenth lesson, and it is the heart of the whole book:
+the thing that overtook the world is not a mob, not a curse, not a
+dragon. It is the fear that made the Old Builders seal the door instead
+of walking through it. The dragon is real, and it is killable. Nothing
+that casts a shadow is stronger than the one who walks toward it with
+light in hand.*
+
+MISSION 13 — THE SUNKEN PALACE
+
+Difficulty: Hard
+
+Mission Briefing
+
+The ocean east of the ravine holds a palace the Old Builders never
+finished building and never dared to enter: a monument of dark
+prismarine, guarded by the elder guardians — ancient fish of pure
+malevolence that curse all who approach. Beneath it lies a fortune:
+sponges, gold, and the deep-sea crystal called prismarine, which
+glows with the light of the sea itself. The missionary does not
+loot ruins. The missionary clears them.
+
+Objective
+
+Enter the ocean monument at (950, 62, −500), defeat the **3 elder
+guardians, mine 64 prismarine and 16 sponge**, and build an
+active conduit at (950, 60, −500).
+
+Supplies
+
+- Conduit: 1
+- Prismarine: 42 (for the conduit frame)
+- Water Breathing potions: 3
+- Doors: 16 (air pockets under water)
+- Glowstone: 16
+- Iron pickaxe: 2
+- Cooked food: 32
+
+Coordinates
+
+- Monument entrance: X 950, Y 62, Z −500
+- Monument bounds: X 940–960, Y 58–80, Z −510 to −490
+- Elder guardian (west wing): X 943, Y 62, Z −505
+- Elder guardian (east wing): X 957, Y 62, Z −495
+- Elder guardian (top): X 950, Y 78, Z −500
+- Conduit site: X 950, Y 60, Z −500
+
+The monument is 20 blocks square, rising from Y 58 to Y 80 — an
+underwater mountain of dark stone. The conduit goes at its heart, at
+the entrance level.
+
+The Plan
+
+1. Prepare for the deep. Drink a Water Breathing potion before you
+   swim in. Bring all three — the mission is long.
+2. Enter. At (950, 62, −500) you find the entrance tunnel. Place
+   doors as air pockets along the way — doors hold air under water, and
+   air is where you catch your breath.
+3. The elders. Three elder guardians haunt the monument: one in the
+   west wing (943, 62, −505), one in the east wing (957, 62, −495),
+   one in the top chamber (950, 78, −500). Each curses you with mining
+   fatigue. Kill them with your pickaxe — they are slow and clumsy
+   outside water's protection.
+4. Strip the palace. Mine prismarine from the walls and floors —
+   you need 64. The blocks cut slowly under water; the conduit will
+   fix that. Break the sea lanterns for extra light and place your
+   glowstone in the corridors.
+5. The sponge room. Find the sponge rooms (they are the rooms whose
+   floors are sand, not prismarine). Break the sponges — 16 of them.
+   They will be priceless when you build underwater again.
+6. Build the conduit. At (950, 60, −500), build the full-power
+   frame: three 5×5 rings of prismarine — one horizontal, two vertical
+   — crossing through the conduit block at the center. 42 prismarine
+   blocks total. When the frame is complete, the conduit activates —
+   and suddenly, within its range, you can breathe, you can see, and
+   you can mine like the sea itself is on your side.
+7. Light the heart. Place the remaining glowstone around the conduit
+   so the heart of the palace glows like a lantern in a cathedral.
+
+Field Recon & Tactical Walkthrough
+
+Beneath calm teal swells at (950, 62, −500) sits a geometric prismarine fortress whose ancient guardians fire scorching eye-beams through clear ocean water. Raiding the Sunken Palace rewards careful preparation like few other missions in the campaign—rush in holding only iron boots and hope, and the Elder Guardians' Mining Fatigue slows your pickaxe to molasses while oxygen slips away in silent bubbles.
+
+Assemble a crisp ocean breach kit on a dry timber staging platform directly above the monument roofline before submerging: Water Breathing potions (extended eight-minute vials), Depth Strider boots, a Respiration helmet, Night Vision potions (turns murky underwater blue into crystal-clear sunlit hallways!), four to six buckets of milk to cleanse Mining Fatigue right before breaking stubborn wall seams, wooden doors (in Java Edition, doors placed underwater create instant lifesaving air pockets!), and TNT paired with single sand blocks—remember a clever veteran secret: placing a single block of sand cleanly atop lit TNT lets it detonate underwater cleanly, blasting open dry entry shafts right through the Elder Guardians' roof chambers even while fatigued!
+
+Divide the palace systematically into three Elder Guardian sectors: the top crown penthouse, the left wing hall, and the right wing hall. Mark cleared archway corners brightly with sea lanterns or distinct netherrack markers so murky loops never lure you back into already-emptied chambers. Once all three Elder Guardians fall and the eerie ghostly face vanishes from your vision, Mining Fatigue breaks permanently—now the real treasure awaits inside the Sponge Drying Rooms and the central eight-block gold core.
+
+Defense, Recovery & Field Lessons
+
+- Laser cover: Guardian beam attacks require unbroken line-of-sight to fire; duck smoothly around any single prismarine pillar for half a second to reset the beam charge cleanly.
+- Sponge mastery: Harvest every wet sponge patch you discover; smelting wet sponges inside your Ironworks furnace at (350, 64, 100) (or placing them instantaneously in the Nether!) dries them crisp in seconds—ready to drain massive underwater vaults later!
+- Future Conduit prep: Note the layout of the palace prismarine cleanly; the blocks recovered here form the backbone of underwater breathing beacons throughout Tiers IV and V.
+
+Expanded Missionary Reflection
+
+The ocean looks peaceful from a wooden boat—flat ripples, golden sunset glints, nothing loud enough to worry a coastal village. Yet beneath that calm surface dwell three ancient guardians quietly draining the energy out of anyone brave enough to dive down and reclaim the temple floor. Deep work always costs more breath than shallow sightseeing. Bring clear potions, steady markers, and enough humility to drink milk and reset when fatigue slows your swing. The gold at the heart of the sunken palace belongs to builders who refuse to quit mid-dive.
+
+Success Checklist
+
+- All 3 elder guardians defeated
+- 64 prismarine mined
+- 16 sponge collected
+- Conduit active at (950, 60, −500) with full frame
+- Monument fully lit, no guardians remaining
+
+Missionary Note
+
+*The sunken palace is the eleventh lesson: what is deepest is often
+what is most afraid of light. The elders did not defend the monument —
+they hid in it, and their curse was only fear made visible. The
+conduit, a heart of light built from the sea's own stone, turns their
+fortress into a lantern. Bring light to the deepest place, and the
+deepest place will serve you.*
+
+MISSION 14 — THE FLOATING CITY
+
+Difficulty: Hard
+
+Mission Briefing
+
+The world below is nearly yours. The fields are lit, the strongroom is
+full, the dragon is dead, and the sea glows with your conduit. But the
+missionary's work is not finished while the sky itself remains
+unclaimed. Twelve hundred blocks east and eight hundred south, the
+plains rise into a mesa — and above the mesa, nothing but air. The
+Old Builders looked up and saw weather. You will look up and see
+the site.
+
+Objective
+
+Build a 30×30 floating island at (1200, 150, 800) with **4
+buildings, a wheat farm, and a waterfall access column** from
+the ground at (1200, 63, 800). The island must be livable: lit,
+fenced, and reachable without taking fall damage.
+
+Supplies
+
+- Dirt: 256
+- Oak planks: 256
+- Glass: 128
+- Lanterns: 64
+- Wheat seeds: 32
+- Water bucket: 1
+- Ladders: 96
+- Cobblestone: 128
+- Scaffolding (bamboo or planks): 128
+
+Coordinates
+
+- Island floor (southwest corner): X 1185, Y 150, Z 785
+- Island floor (northeast corner): X 1215, Y 150, Z 815
+- Waterfall column: X 1200, Y 63 → 150, Z 800
+- Building 1 (northwest): X 1188, Y 151, Z 788
+- Building 2 (northeast): X 1208, Y 151, Z 788
+- Building 3 (southwest): X 1188, Y 151, Z 812
+- Building 4 (southeast): X 1208, Y 151, Z 812
+- Farm: X 1194–1206, Y 151, Z 794–806
+
+The island floats at Y 150, 87 blocks above the mesa floor. Each
+building is 5×5. The farm is 12×12 at the island's center.
+
+The Plan
+
+1. The pillar. At (1200, 63, 800), build straight up to Y 150.
+   Scaffold as you go. This is the spine of the Floating City.
+2. The platform. From the pillar top, build the 30×30 floor:
+   X 1185–1215, Z 785–815. Dirt for the farm zone, planks everywhere
+   else.
+3. The waterfall. At the pillar, make the climb permanent: place
+   water at the top so it falls all the way down, and ring the column
+   with ladders for a dry route. No more scaffolding — the city must
+   stand on its own.
+4. Four buildings. Raise a 5×5 house in each quadrant at the mission
+   coordinates: plank walls, glass windows, plank roofs, one door each.
+   Each house gets a bed, a chest, and a crafting table. Four corners,
+   four homes, one city.
+5. The farm. Till the center 12×12, water it from the bucket, plant
+   32 seeds. The Floating City eats what it grows.
+6. Light and rail. Lanterns every 8 blocks around the island edge —
+   64 total. Ring the edge with glass panels so nothing and no one
+   walks off in the night.
+7. Test the descent. Jump from the edge? No — the missionary tests
+   the waterfall. Climb down the ladders, walk back, and look up. The
+   city hangs in the sky like a promise kept.
+
+Field Recon & Tactical Walkthrough
+
+After crawling through stone tunnels, lava fog, and crushing sea trenches, Mission 14 lifts your boots cleanly off the earth to (1200, 150, 800)—building a luminous sanctuary suspended high above drifting white clouds.
+
+Before raising the first sky-bridge stair, respect altitude discipline. At Y = 150, ordinary grass ridges vanish below blue mist and a single unguarded slip takes away twenty hearts cleanly on impact. Place an unbroken water landing pool directly beneath your vertical ascent column (or raise twin bubble-column elevators powered by Soul Sand up and Magma Blocks down!) so climbing from meadow floor to cloud deck takes five seconds flat without exhausting a single hunger drumstick.
+
+Design your Floating City around balanced civic grace rather than a flat floating stone parking lot. Anchor a central stone plaza rimmed cleanly with glowing lanterns and lush potted saplings, branching into four slim cantilevered sky-bridges linking compact specialized pavilions: an Elytra Launch Tower facing open western air, a Cartographer's Observatory framing the night horizon, a Cloud-Garden Greenhouse fed by cascading glass waterfalls, and a Guest Quarter equipped with beds so phantom swarms never ambush night builders at high altitude.
+
+Remember phantom prevention: hovering awake across open sky for three consecutive nights spawns swooping phantoms out of black stars above Y = 150. Keep a bright sheltered bedroom right beside the main fountain, sleep calmly when storms gather, and never leave half-finished platform roofs dark above your own head.
+
+Defense, Recovery & Field Lessons
+
+- Edge discipline: Raise slim stone wall balustrades or glass-pane railings cleanly around every open walkway before running across decks with heavy inventories.
+- Launch safety: Place a pair of hay bales and glowing landing markers cleanly on your ground-level reception pad at (1200, 64, 800) so returning elytra glides flare softly even in thick evening fog.
+- Cloud clearance: Remember Minecraft renders drifting clouds right around Y = 192—keeping your main plaza comfortably near Y = 150 leaves dramatic white banks scrolling gracefully overhead like an endless moving canopy.
+
+Expanded Missionary Reflection
+
+Every missionary needs a place high enough to remember why they are fighting. Down in the deep mines and flooded ruins, the ceiling presses low enough that you forget how vast the sky actually is. Standing on the marble rim of your Floating City at (1200, 150, 800) as dawn spills amber light across valleys you once crossed terrified on foot, your entire journey snaps into crystal focus. The watchtower, the road, the forge, the bridge, the beacon—every small obedient block fits together into one quiet symphony of reclaimed ground.
+
+Success Checklist
+
+- Island 30×30 at (1185, 150, 785) to (1215, 150, 815)
+- 4 buildings built and furnished
+- Farm planted and harvested once
+- Waterfall and ladder access both functional
+- 64 lanterns placed, glass railing complete
+
+Missionary Note
+
+*The Floating City is the twelfth lesson: the world is not finished,
+and neither are you. The Old Builders built where the ground allowed
+and called it fate. The missionary builds where the work demands, and
+calls it vision. Height is not an obstacle — it is an opportunity.
+Claim the sky, and the sky will hold you.*
+
+MISSION 15 — THE BEACON OF OVERTAKING
+
+Difficulty: Hard
+
+Mission Briefing
+
+Return to where you began. Spawn at (0, 63, 0) — the first plot, the
+first foundation, the place where the reclamation started. The world
+has changed since you stood here with nothing. The house stands, the
+farm feeds, the road glows, the tower watches, the strongroom holds,
+the bridge spans, the gate burns, the river runs, the stronghold is
+open, the dragon is dead, the sea is lit, and a city hangs in the sky.
+One thing is missing: a monument that tells the world why. This
+final mission builds the Beacon of Overtaking — a pyramid, a beam of
+light, and a wall of stone, at the very heart of the world.
+
+Objective
+
+Build a 4-layer beacon pyramid (164 mineral blocks) at
+(−4, 63, −4) to (4, 63, 4), activate the beacon, surround the
+site with a 50×50 stone wall, and raise a banner over the gate.
+
+Supplies
+
+- Beacon: 1
+- Mineral blocks (iron, gold, emerald, or diamond — any mix): 164
+- Cobblestone: 512
+- Quartz (or white blocks for the cap): 128
+- Banner: 1
+- Torches: 64
+- Iron ingots: 16 (to feed the beacon)
+
+Coordinates
+
+- Pyramid base (southwest corner): X −4, Y 63, Z −4
+- Pyramid base (northeast corner): X 4, Y 63, Z 4
+- Layer 2 (7×7): X −3 to 3, Y 64, Z −3 to 3
+- Layer 3 (5×5): X −2 to 2, Y 65, Z −2 to 2
+- Layer 4 (3×3): X −1 to 1, Y 66, Z −1 to 1
+- Beacon: X 0, Y 67, Z 0
+- Wall corner (southwest): X −25, Y 63, Z −25
+- Wall corner (northeast): X 24, Y 63, Z 24
+- Gate (west wall): X −25, Y 63–67, Z 0
+- Banner: X −25, Y 68, Z 0
+
+The pyramid: 9×9 at Y 63 (81 blocks), 7×7 at Y 64 (49), 5×5 at Y 65
+(25), 3×3 at Y 66 (9) — 164 blocks total, crowned by the beacon at
+(0, 67, 0).
+
+The Plan
+
+1. Gather the wealth. You need 164 mineral blocks. Iron is the
+   workhorse (your Ironworks can supply it); gold, emerald, and
+   diamond from your travels fill the rest. The beacon does not care
+   what the pyramid is made of — only that it stands.
+2. Lay the base. At (0, 63, 0), build the 9×9 layer: X −4 to 4,
+   Z −4 to 4.
+3. Raise the pyramid. Layer 2 (7×7) at Y 64, centered. Layer 3
+   (5×5) at Y 65. Layer 4 (3×3) at Y 66. Each layer centered on
+   (0, ?, 0). Check the math: 81 + 49 + 25 + 9 = 164.
+4. Crown it. Place the beacon on the single block at (0, 67, 0).
+   Feed it the 16 iron ingots. The beam erupts — a column of light
+   that pierces the sky and can be seen from any corner of the world.
+   Stand in its glow and select your power: Speed and Haste are the
+   missionary's gifts.
+5. The wall. From (−25, 63, −25) to (24, 63, 24), raise a 2-high
+   cobblestone wall around the beacon site: 50 blocks on each side,
+   four corners. Leave a gate gap in the west wall at (−25, 63–67, 0)
+   — a doorway, not a barricade. The light is not for keeping people
+   out. It is for calling them home.
+6. The banner. Cap the gate at (−25, 68, 0) with the banner — your
+   colors, your mark. The reclamation has a flag now.
+7. Light the ramparts. Torches along the wall every 8 blocks — 64
+   total. The wall glows like a crown.
+8. The view. Climb to the top of your own house at (24, 68, 12).
+   Look west: the beacon's beam rises from the heart of the world.
+   Walk the Lantern Road one last time. Count the landmarks — every
+   one of them, yours. The world is no longer overtaken. It is
+   overtaken by light.
+
+Field Recon & Tactical Walkthrough
+
+Every road in the first three tiers leads back to the very first grass block where your compass settled north: (0, 63, 0). Raising the Beacon of Overtaking at (0, 67, 0) completes the surface campaign—turning spawn from an empty wilderness starting line into a shining lighthouse piercing straight through storm clouds from bedrock to build limit.
+
+Verify your full pyramid geometry before setting the Nether Star beacon on its crown. A maximum-power Tier-4 beacon demands 164 solid mineral blocks stacked in four stepped square layers beneath the center glass core:
+- Bottom layer (Y = 63): 9 × 9 (81 blocks of iron, gold, emerald, diamond, or netherite)
+- Second layer (Y = 64): 7 × 7 (49 blocks)
+- Third layer (Y = 65): 5 × 5 (25 blocks)
+- Top layer (Y = 66): 3 × 3 (9 blocks)
+- Beacon core (Y = 67): 1 crafted Beacon block (5 glass + 3 obsidian + 1 Nether Star earned by defeating the Wither!)
+
+Never place opaque leaves, decorative roof timbers, or stone arches directly across the center column above (0, 67, 0)—a beacon demands unbroken sky access all the way past the clouds, though tinted or stained glass panes/blocks nestled cleanly right above the lens tint the entire towering beam warm gold, radiant cyan, or crisp amber without breaking the signal!
+
+Design the plaza around the pyramid as a living memorial of the campaign: hang crisp oak plaques listing the exact coordinates of Missions 1 through 14, frame the corners with lanterns salvaged along the road, and set the active aura cleanly to Haste II + Regeneration (fed with a single symbolic iron ingot!) so every missionary passing through spawn instantly feels lighter steps and renewed strength radiating outward fifty blocks in every direction.
+
+Defense, Recovery & Field Lessons
+
+- Wither containment warning: Never summon the Wither directly beside spawn's timber cottages! Fight it cleanly inside a sealed deep deepslate strip-tunnel below Y = -50 far away from cherished builds so its opening blast never touches your foundation stones.
+- Beam visibility check: Walk out to the Watchtower at (−120, 64, −40) and the Lantern Road cairn at (100, 64, 100) after sunset to verify the vertical beam rises clear and unclipped against night stars.
+- Stained glass elegance: Stacking alternating golden and white glass blocks right above (0, 67, 0) shifts the beam into a warm sunset gold echoing every humble torch lit along the road.
+
+Expanded Missionary Reflection
+
+Compare the first minute of this book with this moment. You began at (0, 63, 0) staring into tall grass with bare fists and fading afternoon sun. Now you stand on the polished rim of (0, 67, 0) beneath an unbroken shaft of white-gold fire visible from every corner of your reclaimed valley. Nothing forced the night to give way easily—it took shelters, farms, roads, towers, mines, vaults, forges, bridges, portals, circuits, strongholds, dragons, sunken temples, and cloud plazas. Yet when light is laid patiently, even spawn itself becomes a cathedral.
+
+Success Checklist
+
+- Pyramid built to exact spec: 81 + 49 + 25 + 9 = 164 blocks
+- Beacon active, beam visible from the ground
+- Wall 50×50, 2 blocks high, with gate
+- Banner raised over the gate
+- 64 torches on the ramparts
+- View from (0, 150, 0): the world, lit, claimed, and free
+
+Missionary Note
+
+*This is the last lesson, and it is the whole book in one beam of
+light: you do not reclaim the world by conquering it. You reclaim it by
+lighting it. The Old Builders built walls to keep the dark out and the
+dark simply waited. You built a light that makes the dark irrelevant.
+Go where the mission takes you. Build what the work demands. Light
+what you build. And when the night comes — and it will come — let it
+find a world that is already overtaken.*
+
+By the light. By the work. By the world you took back.
+
+Mission complete.
+
+EPILOGUE — THE OVERTAKING
+
+The beacon burns. The world is yours.
+
+Fifteen missions, three tiers, one world reclaimed. You began with
+nothing but a compass and a commission, and you end with a kingdom of
+light: a home at (24, 64, 12), a farm at (−45, 63, 80), a road of
+torches from spawn to (100, 64, 100), a tower at (−120, 64, −40), a
+mine at (50, 16, −70), a strongroom at (200, 30, 300), an Ironworks
+at (350, 64, 100), a bridge across the God-Split, a gate to the Nether
+at (500, 64, −400), a river of redstone at (620–676, 63, 300), a
+stronghold found at (812, 34, 213), an End conquered, a sea made
+light, a city in the sky, and a beacon at the heart of it all.
+
+The world was overtaken once. Now it is overtaken by something better.
+
+The book is finished. The mission is not. The world beyond the beacon
+still holds dark corners, unbuilt bridges, unfound strongholds. That is
+not a tragedy. That is the work. The missionary's commission never
+expires — it just changes shape.
+
+Go, and take the next world back.
+
+TIER IV — EXPERT
+
+The beacon burned the shadow off the surface, and the world above is yours — but the dark does not die; it descends. It sank through the stone to the oldest places, where no missionary ever planted a torch, and there it woke a city that listens and a warden that hears. The easy days are finished. From this tier forward, every mission is a descent.
+
+MISSION 16 — THE CITY THAT LISTENS
+
+Difficulty: Expert
+
+Mission Briefing
+
+The Beacon of Overtaking at (0, 67, 0) did what it was built to do: it burned the shadow off the face of the Overworld. Crops grow at (−45, 63, 80). The Lantern Road holds from spawn to (100, 64, 100). The sea around (950, 62, −500) is calm, and the sky city at (1200, 150, 800) has not seen a phantom in a fortnight. The surface belongs to the light. That is precisely why the shadow left it.
+
+It went down. Down through the soil, down through the stone, down to the deepslate depths where the Old Builders' first enemy still sleeps in a city older than memory. The shadow found that city and poured itself into it like water into a well. Now the sculk spreads through the deep like a black tide — across the floors, up the walls, whispering through the sensors of a civilization that fell before the first torch was ever lit. The city hears again. And the Warden walks.
+
+Field report, missionary. The sculk is climbing. Sensors have been found in caves at Y = 30, then Y = 40, then Y = 52 — each week higher, each week hungrier. The shadow is not trying to hold the deep. It is trying to breach the surface from underneath, to overtake the world a second time, from below, where the Beacon cannot see and no light has ever been planted. The catalyst at the city's heart is feeding. Every death in the deep feeds it. Every careless footstep feeds it. If it is not silenced, the sculk breaks the surface inside a week.
+
+The seat of that shadow is the Heart of the Unmade: a sculk catalyst enthroned on a pedestal of reinforced deepslate at (−1480, −48, 950), in the crossing of the city's four great avenues. It is guarded by three sculk shriekers and by the Warden itself, which does not watch — it listens. Your commission today is to walk into the hearing of the dark and do your work without being heard. You will crouch. You will lay wool. You will break the Heart and bury a light in its chest. If you run, the Warden will find you. If you hide, it will hear your heartbeat. Expert means there is no third mistake.
+
+Objective
+
+Descend to the ancient city beneath (−1450, 63, 980), silence all three sculk shriekers, break the Heart of the Unmade at (−1480, −48, 950), and seal its socket with glowstone beneath wool before the Warden claims you.
+
+Supplies
+
+- Diamond pickaxe: 1
+- Iron pickaxe: 2
+- Iron shovel: 1
+- Iron sword: 1
+- Glowstone: 12
+- White wool: 64
+- Torches: 16
+- Oak planks: 16
+- Cooked beef: 12
+- Water bucket: 1
+- Splash potion of Night Vision: 1
+- Golden apple: 1
+
+Coordinates
+
+- Descent shaft mouth: X −1450, Y 63, Z 980
+- Shaft bottom: X −1450, Y −52, Z 980
+- Tunnel junction / wool door: X −1470, Y −48, Z 965
+- Retreat burrow: X −1440, Y −50, Z 1000
+- First shrieker: X −1465, Y −48, Z 960
+- Second shrieker: X −1477, Y −48, Z 955
+- Third shrieker: X −1483, Y −48, Z 958
+- Heart of the Unmade: X −1480, Y −48, Z 950
+
+The ancient city sprawls beneath a forgotten forest in the world's far northwest, deeper and farther from spawn than any site yet claimed. The descent shaft drops at the city's northeast rim; the great avenue runs south to the heart-crossing, where the four avenues meet. The retreat burrow is not a ruin — you will dig it yourself before anything wakes. Dig it before you need it.
+
+The Plan
+
+1. Mark the descent. At (−1450, 63, 980), clear the ground and dig a 2×1 shaft straight down. Descend one block at a time, alternating which of the two squares you stand in, so you never fall more than a single block. Place one torch every 8 blocks down the wall — 16 torches will light the whole descent. Stop at Y = −52. Do not break through into the open air of the city yet.
+
+2. Read the dark. Stand still at the shaft bottom. Drink the splash potion of Night Vision. The city opens west of you: rooftops of a fallen civilization, avenues of sculk, the green pallor of a place the sun forgot. If you hear the skitter of sensors, freeze. The Warden is blind but not deaf; sound is its only sense, and it is always listening.
+
+3. Build the wool door. From the shaft bottom, dig a 1×2 tunnel west to (−1470, −48, 965). Before you break into the city, place 4 white wool blocks in the tunnel mouth, a full 2×2 seal. Then break only the two bottom wool blocks to make a crawl-gap. This is your door. You will seal it again on the way out, and if the Warden comes, this door is your only wall.
+
+4. Dig the burrow. Before you ever set foot in the city, carve a side tunnel northeast from the junction to (−1440, −50, 1000) — crouch-high, nothing more. Mouth it with 3 oak planks and seal it with 1 wool block when you are not inside. Stock the water bucket here. If the Warden wakes, this is your confessional: go in, close the wool behind you, and sit in the dark without moving until the footsteps pass.
+
+5. Court the avenue. Crouch through the crawl-gap. The great avenue runs south to the heart-crossing. Mark the three shriekers in order: the first at (−1465, −48, 960), the second at (−1477, −48, 955), the third at (−1483, −48, 958). Never step on bare sculk. Lay a wool block where your foot will go, stand on it, recover it, and move. Wool makes no sound, and the sensors cannot hear through it. You are not walking; you are translating yourself across the dark.
+
+6. Silence the sentries. Take the first shrieker. Cup it in wool — six blocks, one on every face — then break it with your iron pickaxe. The wool drinks the vibration; the city does not hear. Repeat for the second, then the third, always nearest first. If you trigger a shrieker and the Warden rises, do not run. Walk, crouched, to the burrow, and wait until the Darkness passes. A golden apple is for the moment you are caught; a footstep is for the moment you are not.
+
+7. Lay the light road. From the junction to the heart, lay a 1-thick carpet of white wool, 2 blocks wide: 30 blocks in 15 pairs, placed while crouching, ending flush at the pedestal's edge at (−1480, −48, 950). This carpet is your road in and your road out. When the Heart breaks, the city will scream — you need to already know the way home by feel.
+
+8. Ring the altar. The Heart of the Unmade sits on a pedestal of reinforced deepslate, all four avenues bowing toward it. Place 8 glowstone blocks in a ring around the pedestal: the four cardinal directions first, then the four diagonals, each flush with the floor. This ring is your landmark and your accusation — the first light this city has seen since it fell. When the dark screams, your eyes will know the way out.
+
+9. Break the Heart. Stand on the wool carpet at the pedestal's edge, reach across the ring, and break the sculk catalyst. You do not need to keep it; the breaking is the work. In the same breath, drop one glowstone into the empty socket and tuck one wool block over it. The light, hidden but alive, buried in the chest of the dark. The Heart is silenced.
+
+10. Withdraw and seal. Walk backward down the carpet, breaking the wool behind you block by block, until you reach the crawl-gap. Break the wool door, then refill the tunnel mouth — 4 wool blocks, or the oak planks if the Warden is close behind. Climb the shaft the way you came, one block at a time. When you step out at (−1450, 63, 980), stand in the sun. The city is below you now. Let it listen to silence.
+
+Success Checklist
+
+- Shaft completed: 2×1 descent at (−1450, 63, 980) to Y = −52, torched every 8 blocks.
+- Retreat burrow dug at (−1440, −50, 1000), sealed with wool, water bucket staged inside.
+- All three shriekers broken beneath wool shrouds: (−1465, −48, 960), (−1477, −48, 955), (−1483, −48, 958).
+- White-wool carpet laid 2 wide from the junction (−1470, −48, 965) to the heart (−1480, −48, 950).
+- Glowstone ring in place: 8 blocks around the pedestal, one per cardinal and diagonal.
+- Heart of the Unmade broken; socket sealed — one glowstone covered by one wool block.
+- Carpet broken behind you, tunnel mouth sealed, and you breathe open air at the shaft mouth — the Warden, if it rose, left below with the city.
+
+Missionary Note
+
+You went down into a city that listens, and you learned what the shadow has always known but never understood: sound is a kind of light. Every footstep is a lantern. Every careless breath is a beacon. The Warden is what we become when we stop listening — a blind thing that only knows how to strike what moves. Walking back up that shaft, I understood that the missionary's work is not to be loud. It is to be present.
+
+The glowstone you buried under wool will burn for a thousand years and never be seen. That is not waste. That is the shape of faith: one small light, held quietly, in the chest of a world that forgot light entirely. The Heart is dead. The city is silent. And you are the one who made it so by making almost no sound at all.
+
+They will tell you the light is for the high places — the beacons, the towers, the mounted torches of the Lantern Road. But the light is not for the easy places. It is for the deep ones. It is for the one block of glowstone you leave where no one will ever see it, doing its work forever.
+
+— Still commissioned. Still descending.
+
+MISSION 17 — THE TRIAL THAT NEVER ENDS
+
+Difficulty: Expert
+
+Mission Briefing
+
+The city sleeps again, but the shadow does not die — it travels. When you broke the Heart of the Unmade at (−1480, −48, 950), the darkness did not scatter; it sank east, under the mountain plate, through two thousand blocks of stone, and poured into the one place the Old Builders left behind when they abandoned the world: their trial chambers. In the first days, the Old Builders did not hand down strength — they tested for it. They built courts where a champion walked through four trials and took a Heavy Core from the vault as proof of worth. The shadow found that court, corrupted the four spawners, and turned the proving ground into an engine of despair.
+
+Field report, missionary. The four trial spawners no longer test. They churn. Each one runs an endless ominous trial, summoning wave after wave that fights not for the court but for the dark. Every death in those halls feeds the sculk beneath the floor. A corrupted Breeze now rules the aerie — it has learned to catch arrows in the wind and throw them back at the archer. And at the center of it all, in the vault at (1845, −18, −1155), the Heavy Core sits on its plinth, waiting. That core is the keystone of the court, the weight a champion once carried up into the world. The shadow intends to crown it: a black beacon rising from the ravine east of your farms, broadcasting darkness instead of light.
+
+It is close. Scouts have seen the breach at (1820, 63, −1180) glowing at night, a green pulse like a heartbeat in the stone. When the core is crowned, the corruption will not stay below. It will boil up out of the east, cross the Lantern Road, climb the farm at (−45, 63, 80), and choke the roots of everything you built. The Beacon of Overtaking at (0, 67, 0) can hold the surface against a siege of shadows — but not against a second beacon. The shadow has learned from you, missionary. It saw what a high place with a bright heart can do. Now it wants one of its own.
+
+The city taught you to be quiet. The court will teach you to be loud and survive it. Four trials, four keys, one vault, one long road home through hostile ground. And one deadline: the core must be planted as the keystone beneath the Beacon before the third sunrise. If the sun rises twice after you take the core and it is still unplanted, the shadow wears it as a crown, and the next mission begins beneath a light that burns the wrong way.
+
+Objective
+
+Descend into the corrupted trial court beneath (1820, 63, −1180), break all four corrupted trial spawners, take the Heavy Core from the vault at (1845, −18, −1155), and plant it as the keystone beneath the Beacon of Overtaking at (0, 60, 0) before the third sunrise.
+
+Supplies
+
+- Iron sword: 1
+- Shield: 1
+- Iron pickaxe: 1
+- Iron shovel: 1
+- Torches: 24
+- Cobblestone: 32
+- Oak planks: 8
+- Gravel: 16
+- Cooked beef: 8
+- Water bucket: 1
+- Splash potion of Healing: 2
+- Golden apple: 1
+
+Coordinates
+
+- Ravine breach / shaft mouth: X 1820, Y 63, Z −1180
+- Shaft bottom / antechamber: X 1820, Y −16, Z −1180
+- Hall of the First Trial: X 1808, Y −18, Z −1194
+- Hall of the Second Trial: X 1832, Y −18, Z −1208
+- Aerie of the Third Trial: X 1856, Y −24, Z −1176
+- Pit of the Fourth Trial: X 1836, Y −28, Z −1140
+- Vault of the Heavy Core: X 1845, Y −18, Z −1155
+- Escape shaft foot: X 1860, Y −16, Z −1148
+- Escape shaft mouth: X 1860, Y 63, Z −1148
+- Hilltop checkpoint: X 1200, Y 78, Z −780
+- Heart keystone socket: X 0, Y 60, Z 0
+
+The court sprawls beneath a broken birch forest far east of anything you have claimed — deeper and farther from spawn than the ancient city itself. The ravine breach drops into the antechamber at the court's western rim. From there, the four trial halls surround the central vault like spokes around a hub: the first hall northwest, the second south, the aerie and the pit to the east. The escape shaft is not a ruin — you will dig it yourself before anything wakes, and you will be glad you did.
+
+The Plan
+
+1. Breach the ravine. At (1820, 63, −1180), the earth has cracked open. Widen the crack into a 1×2 shaft and descend one block at a time, alternating your two standing squares so you never fall. Place one torch every 8 blocks — 10 torches light the whole descent. Stop at the floor at (1820, −16, −1180). Do not enter the court until you have read it.
+
+2. Seal the doors. Stand in the antechamber and map the court from the shadows. Four halls bow outward; the vault sits at the heart. Before you wake anything, take your 32 cobblestone and seal every corridor you will not use first — four doors, 8 blocks each, mortared tight. A trial court has one rule: only the tested may advance. You are not here to be noble. You are here to make the court fight you one trial at a time.
+
+3. Earn the first key. Step into the Hall of the First Trial at (1808, −18, −1194). The corrupted spawner ignites and summons six zombies, one of them armored in iron. Fight them in the chokepoint you sealed in step 2 — shield up, sword out, one at a time. When the last one falls, break the spawner with your iron pickaxe. It spits out the first Trial Key. Key 1 of 4.
+
+4. Dig the second road. Your ears will tell you the court is waking. Do not answer. Before you touch the second hall, climb to the eastern edge of the antechamber, start a 1×1 shaft at (1860, −16, −1148), and dig straight up to the surface. Torch it every 6 blocks — 8 torches. This is your flight home, and you will need it sooner than you want. When you break through at (1860, 63, −1148), stand in the air for one breath, then go back down.
+
+5. Run the gauntlet. The Hall of the Second Trial at (1832, −18, −1208) is an arrow corridor: tripwires string head-high across the floor, dispensers wait in the walls, and a skeleton spawner burns at the far end. Your shovel is your friend. Drop the water bucket and flood the corridor floor, then swim beneath the tripwires — the strings hang at standing height, and the water will carry you under them. The skeletons' arrows slow in the water; your shield catches the rest. When you reach the spawner, break it. Key 2 of 4.
+
+6. Face the storm. The Aerie of the Third Trial at (1856, −24, −1176) is a twelve-block-tall chamber ringed with pillars, and the corrupted Breeze rules the sky above it. Do not draw your bow — the Breeze catches arrows and throws them back. Let it fire first. Absorb its wind charge on the shield, advance during the stagger, and strike with the sword when the storm holds still. When it drops a wind charge, pick it up and throw its own storm in its face, then finish it on the ground. Climb the pillars and break the spawner in the aerie's crown. Key 3 of 4. If you fall, the golden apple is for the fall — not for the climb.
+
+7. Drown the pit. The Pit of the Fourth Trial at (1836, −28, −1140) spans a ravine too wide to jump. The corrupted spawner pours eight spiders across it. Bridge the gap with your 8 oak planks, stand at the middle, and sweep them into the ravine with your sword — the walls below are sheer, and spiders cannot climb what they cannot reach. Break the spawner. Key 4 of 4.
+
+8. Take the weight. The Vault of the Heavy Core at (1845, −18, −1155) sits in the shadow of all four halls. Set each key into its housing — four keys, four trials, in the order you earned them. The vault grinds open, and there it is: the Heavy Core, the keystone of the Old Builders' whole court, thrumming with everything the shadow has fed it. Take it. The moment it leaves the plinth, the Endless Trial begins: the court bellows, the corrupted spawners flicker with borrowed life, and the shadow knows exactly where you are. You have until the third sunrise. Move.
+
+9. Climb to light. Two corrupted breezes drop from the aerie as you cross the antechamber. Do not fight them — run. You know the way: east to (1860, −16, −1148), up the shaft you dug in step 4, one block at a time, 8 torches showing the way. Break through at (1860, 63, −1148) and face west. The road home is 1,800 blocks long, and the core in your pack is a dinner bell. Every hostile within 32 blocks will walk straight at you. Eat the cooked beef on the move. Do not stop for loot. Do not stop to fight what you can outrun.
+
+10. Plant the keystone. At (1200, 78, −780), crest the hill, catch your breath, and look west — the Beacon of Overtaking is a needle of light on the horizon. From the hill, the ground slopes down to the home fields and the gate of your own land. At (0, 63, 0), dig three blocks down to the foundation of the Beacon and carve a 1×1 socket at (0, 60, 0). Set the Heavy Core into the stone. The hum stops. The shadow's beacon dies before it is ever lit. Climb to (0, 67, 0), stand on the Beacon's crown, and watch the sunrise you earned.
+
+Success Checklist
+
+- Descent shaft dug at (1820, 63, −1180) to Y = −16, torched every 8 blocks.
+- All four corridor doors sealed with 32 cobblestone before combat begins.
+- Four corrupted trial spawners broken: first hall (−1194), arrow corridor (−1208), aerie (−1176), spider pit (−1140) — all four keys recovered.
+- Vault of the Heavy Core opened; the Heavy Core taken from (1845, −18, −1155).
+- Escape shaft dug from (−16, −1148) to the surface at (1860, 63, −1148), torched every 6 blocks.
+- Heavy Core planted at (0, 60, 0) beneath the Beacon before the third sunrise.
+- Sunrise view from the Beacon at (0, 67, 0): the eastern horizon is dark, but the weight is in the ground, and the light holds.
+
+Missionary Note
+
+The Old Builders did not put the Heavy Core at the end of the trial as a reward. They put it there as a teaching. Any champion could defeat the four trials — that was the easy part. The hard part was carrying the weight home. You can win every fight and still lose the mission on the road, with the prize in your hands and your eyes on the horizon. The dark knows this. That is why it hunts the carrier and not the fighter.
+
+The shadow wanted a crown. You gave it a keystone instead. That is the whole of the mission's lesson: the darkness wants to be worn, lifted up, displayed, adored. Light wants to be buried — set at the bottom of things, where no one sees it, holding up everything that is seen. The glowstone under the sculk. The core under the Beacon. The weight at the bottom of the court that keeps the whole structure honest.
+
+They will say the missionary's work is to fight. It is not. It is to carry. And what you carried this time was not a block of ancient stone — it was the proof that the land you reclaimed can bear weight again. The Beacon stands on something now. So do you.
+
+— Still commissioned. Still carrying.
+
+MISSION 18 — THE BONE CROWN
+
+Difficulty: Expert
+
+Mission Briefing
+
+The shadow has learned your method. It watched you break the Heart of the Unmade and silence the city that listens. It watched you carry the Heavy Core home and bury it in the foundation of your own light. It has seen, mission after mission, what one beacon at the center of the world can do to a sky full of dark. And now it has decided to stop copying your light and to copy your death.
+
+Deep in the Nether, in a fortress of black stone at (150, 68, −260), the shadow has gathered the bones of the Old Builders' greatest kings and is forcing the wither skeletons to grind them into skulls. Three skulls. Three curses bound together with soul sand and an eclipse. It is building a Wither — not the wild beast that sometimes claws up from the depths, but a crowned one, anointed, aimed. When the eclipse reaches its zenith between the second and third sunrises, the shadow intends to build that Wither in the foundation beneath the Beacon of Overtaking at (0, 67, 0) and let it unmake everything you have reclaimed: your home, your farm, your road, your tower. Not by raiding. By being the one bright enemy that outshines your light.
+
+Field report, missionary. The first skull is finished. The second is half-carved. The third waits on the eclipse flame. The shadow is slow only because bone is slow. You are faster.
+
+Your commission today is to steal the crown before it is worn. Enter the Nether. Raid the fortress. Cut the skulls from the skeletons' own ribcages. Collect the soul sand. Then — because the shadow is not the only one who can build — you will build the Wither yourself, but in your arena, not its altar: in a grave you dig, in a tunnel you control, beneath a far birch field that no one you love will ever walk. And when it dies, you will take its star, walk home through the ash, and crown the Beacon with a second light.
+
+If the second sunrise finds you without the star, walk west anyway. The work is the work even when it fails. But better: do not fail.
+
+Objective
+
+Travel through the Nether, raid the fortress at (150, 68, −260) for 3 wither skeleton skulls and 4 soul sand, raise the Wither in a sealed grave at (−2200, 40, 1900), slay it before the second sunrise, and set its Nether Star into the Beacon of Overtaking at (0, 67, 0).
+
+Supplies
+
+- Netherite sword (Looting III): 1
+- Shield: 1
+- Diamond pickaxe: 1
+- Iron shovel: 1
+- Bow (Power III): 1
+- Arrows: 32
+- Flint and steel: 1
+- Obsidian: 10
+- Milk bucket: 1
+- Torches: 16
+- Cooked beef: 16
+- Golden apple: 2
+- Splash potion of Healing: 2
+- Water bucket: 1
+
+The skulls and soul sand are not supplied — you will take them from the dead and the dunes. Ten obsidian build the shortcut home. Four soul sand build the enemy. The netherite blade, drawn from the strongroom at (200, 30, 300), is the last thing the shadow expects you to carry into its own kingdom.
+
+Coordinates
+
+- Nether gate (existing): X 500, Y 64, Z −400
+- Nether bunker (existing): X 62, Y 64, Z −50
+- Wither-skeleton fortress bridge: X 150, Y 68, Z −260
+- Soul sand dune: X −100, Y 66, Z 140
+- Arena portal foot (Nether): X −275, Y 70, Z 238
+- Arena portal (Overworld): X −2200, Y 63, Z 1900
+- Arena antechamber: X −2200, Y 40, Z 1900
+- Kill tunnel mouth: X −2220, Y 40, Z 1900
+- Bone altar: X −2200, Y 40, Z 1900
+- Beacon crown point: X 0, Y 67, Z 0
+
+The old Nether gate at (500, 64, −400) is your door; the bunker at (62, 64, −50) is your porch — use them, but do not claim them. The fortress bridge lies northeast of the bunker across a sea of lava. The soul sand dune waits southwest of the fortress where the basalt delta begins. The arena portal sits in open basalt at (−275, 70, 238); light it, step through, and the Overworld opens on an empty birch field nobody remembers. Dig your grave there, fight your fight, and come home the same way: through the ash, out the old gate, and west to the Beacon.
+
+The Plan
+
+1. Pass the gate. Bring your supplies to the Nether gate at (500, 64, −400) and step through. You emerge in the bunker at (62, 64, −50). The fortress is northeast. Walk the basalt, do not sprint, and do not trade with the piglins — you did not come to bargain. Your first golden apple is not for this walk.
+
+2. Court the fortress. The wither skeletons rule a bridge at (150, 68, −260) spanning a lava sea too wide to jump. Approach from the west, where the bridge meets the land, and mark the landing pad as your fallback. Wither skeletons are tall, fast, and their swords burn; the wither effect is a slow hook. The milk bucket rides on your belt, not in your pack.
+
+3. Reap the valley. Do the easy harvest first. Backtrack west-southwest to the soul sand dune at (−100, 66, 140) and mine 4 soul sand — not 3. Four. The Wither's altar needs four and no fewer, and a broken altar in the middle of the fight is a broken plan. Pocket the sand, then return to the fortress. One death at a time.
+
+4. Reap the kings. Now earn the crown. On the fortress bridge at (150, 68, −260), fight the wither skeletons one at a time — shield up, sword out, Looting III drinking in every death. Stay on the bridge's west end so you can retreat to the landing pad if a second skeleton joins. Skull chance is one in forty; Looting raises the dead's generosity. When the third skull drops, do not celebrate. The fortress now knows who the thief is.
+
+5. Plumb the shortcut. Carry the three skulls and the soul sand through the Nether to the open basalt field at (−275, 70, 238). Place the 10 obsidian in a portal frame — 4 wide, 5 tall — and light it with the flint and steel. Do not step through yet. Stand in the frame, take a breath of ash, and recall what the eclipse means: you are racing the shadow's crown, and this portal is the road that beats it home.
+
+6. Open the grave. Step through. The Overworld delivers you to the empty birch field at (−2200, 63, 1900). Mark the portal with 2 torches. At the foot of the easternmost birch, dig a 1×2 shaft straight down to Y = 40 — one block at a time, torches every 6 blocks, 8 torches in all. At the bottom, carve an antechamber 5 wide, 5 tall, and 7 deep, centered at (−2200, 40, 1900). From its west wall, dig the kill tunnel: 2 wide, 2 tall, 20 blocks long, ending at (−2220, 40, 1900). Line the tunnel mouth with 4 cobblestone mined from the chamber walls. This is not a fight. It is a funnel.
+
+7. Build the enemy. At the center of the antechamber, place the soul sand in a T — three blocks on the ground, one block on top of the middle. Then place the three wither skeleton skulls, one on each of the risen faces. Stand behind the tunnel mouth when the third skull clicks into place. The Wither does not rise gently. It detonates the air around it, and in that roar you will hear the shadow's disappointment.
+
+8. Fight the storm. The Wither is too tall for the antechamber, which is the point: it cannot tower, it cannot charge freely, and its black skulls break the chamber walls but not your funnel. Fight from the tunnel. Draw the bow and put your 32 arrows into its chest while the room blackens. It will chase. When it reaches the tunnel mouth, meet it with the netherite blade — block, strike, block, strike. When its health drops below half, it gains bone armor and arrows mean nothing; commit to the sword, drink the healing potions when your hearts slip below half, and save the golden apples for the moments the wither effect takes hold. The milk bucket is the cure for a fight that goes long. The second golden apple is the cure for a fight that goes wrong.
+
+9. Claim the star. The Wither dies with a sound like a collapsing mine. Where it stood, the Nether Star drops, white against the dark of the chamber. Take it immediately — the star is the only thing in this mission that outshines the Wither itself, and the shadow will send a final line of strays down the shaft to rob you of it. Kill them or outrun them. The star in your pack is the crown now.
+
+10. Return through the ash. Climb the shaft, reach the portal at (−2200, 63, 1900), and step through to the basalt field at (−275, 70, 238). The bunker is southwest with the sun — walk the Nether by compass and torchlight until you stand on the bunker's obsidian floor. Step through the old gate and emerge at (500, 64, −400) as the second sunrise reddens the east. If the first light is already up, run west. The road from the gate to spawn is 500 blocks of open ground, and you still have 500 more to carry.
+
+11. Crown the Beacon. At (0, 67, 0), climb the Beacon of Overtaking and set the Nether Star into the socket at its crown. The star seats itself with a sound like a bell struck underwater. The Beacon's light doubles; a second beam goes up, then a third, then a fourth, until the column of light is the shape of something that cannot be outshone. Stand on the crown and watch the sun come up again. The eclipse is broken. The shadow's crown is yours. The Wither is dead, and you are the one who buried it and wore its star.
+
+Success Checklist
+
+- 4 soul sand mined from the dune at (−100, 66, 140).
+- 3 wither skeleton skulls taken from the fortress bridge at (150, 68, −260).
+- Shortcut portal built at (−275, 70, 238) in the Nether and lit; Overworld portal framed at (−2200, 63, 1900).
+- Grave dug: antechamber 5×5×7 at (−2200, 40, 1900) with a 2×2×20 kill tunnel to (−2220, 40, 1900).
+- Wither summoned on the bone altar at (−2200, 40, 1900) and slain before the second sunrise.
+- Nether Star recovered and carried back through the arena portal, the Nether, the bunker, and the old gate to (500, 64, −400).
+- Nether Star seated in the Beacon crown at (0, 67, 0); the beam is doubled.
+- Survive the crown: stand at (0, 67, 0) at sunrise, eat, and look northeast toward the birch field — a grave you dug holds a silence you made.
+
+Missionary Note
+
+You did not defeat the shadow's Wither. You stole its crown first, and then you gave the crown a coffin. That is the difference between the dark and the missionary at last: the dark builds its enemy out of desperation and anoints it with fear; the light digs its own grave, carves its own funnel, and invites the enemy to come where the light already waits. You did not fight the storm. You built a room for it. There is a grave in the birch field now, and it is your cathedral.
+
+The skulls of kings are only bones with a bad reputation. The shadow measured them and found them worthy of worship; you measured them and found them worth four blocks of soul sand and a blade's reach. Everything the dark fears enough to build, you can bury. Nothing that bows to the eclipse outlives a missionary who knows how to dig.
+
+And the star is yours now, seated in the Beacon's crown, burning over the home you built with your own hands. The Wither was the shadow's last honest weapon. What follows will be stranger — silent cities, sunken courts, kings of bone and water. But you carry the star. You have seen how the light is put in its place: not on a throne, but at the heart of everything that matters.
+
+— Still commissioned. Still digging. Still crowned.
+
+MISSION 19 — THE VOID CROWN
+
+Difficulty: Expert
+
+Mission Briefing
+
+The Wither is dead. Its star sits crowned in the Beacon of Overtaking at (0, 67, 0), and the surface of the world has never been safer. That is no accident. The shadow watched you win the deep, the Nether, and the grave — so it stopped coming to your world entirely. It fled outward this time, through the old stronghold door at (812, 34, 213), into the End you conquered and then walked away from. It found the arena where the Dragon died, went past the rim of the main island, across a thousand blocks of open void, and built a lens on the farthest island. A lens pointed at home.
+
+Field report, missionary. The Void Crown is an end crystal grown to wagon size, hovering over a pit of nothing at (−1030, 64, −820) in the End, ringed by chorus and black stone. Four anchor crystals feed it from the island's corners, and a shulker squats on each pillar like a gargoyle. When the moon fills, the shadow means to open a rift in the sky directly above the Beacon — not a beam of dark, but a tear. A hole through which the End's emptiness pours down onto spawn, your home at (24, 64, 12), your farm at (−45, 63, 80), your Lantern Road, everything you have spent nineteen missions putting into the ground. It will not raid you. It will unmake you by subtraction, one swallowed block at a time.
+
+The moon is waxing. On the third sunrise from now it is full, and when it fills, the ritual is done. The End has no days — it stands outside the sun — so your only clock is the one you left behind. Between you and the crown lie shulkers, a dead city, and a void with no floor. There is no wool door this time, no burrow, no cobblestone corridor to hide in. The shadow has read every mission you have fought; it built a court with nothing to dig, nothing to bridge, no place to crouch. The only road is flight, and the only wings in a thousand blocks are the elytra rotting in an End ship at (462, 96, 382).
+
+Expert means the ground is not stone. The ground is nothing. You will steal the wings, learn the wind, break the anchors, and break the crown — and then you will fly home before the moon fills. Fall once, and you do not hit the floor of the world; you hit the end of it.
+
+Objective
+
+Enter the End through the stronghold portal at (812, 34, 213), steal the elytra from the End ship at (462, 96, 382), fly the void to the citadel at (−1030, 64, −820), destroy all four anchor crystals and the Void Crown they ward, and return through the exit portal at (0, 64, 0) before the moon waxes full.
+
+Supplies
+
+- Netherite sword: 1
+- Shield: 1
+- Bow (Power III): 1
+- Arrows: 24
+- Iron pickaxe: 1
+- Cobblestone: 64
+- Firework rockets (flight duration 3): 18
+- Torches: 16
+- Cooked beef: 8
+- Golden apple: 2
+- Splash potion of Healing: 2
+- Splash potion of Slow Falling: 2
+
+No water bucket — water does not belong here. No shovel — there is nothing to dig. Eighteen rockets is the entire road map, out and home, with one spare breath. Count them before you step through the door.
+
+Coordinates
+
+- Stronghold End portal (Overworld): X 812, Y 34, Z 213
+- Obsidian platform (End): X 0, Y 49, Z 0
+- Main island bridgehead: X 320, Y 64, Z 300
+- First End city: X 460, Y 90, Z 380
+- End ship / elytra rack: X 462, Y 96, Z 382
+- Halfway rock: X −290, Y 64, Z −215
+- Citadel landing ledge: X −1040, Y 64, Z −830
+- Anchor crystal — northwest: X −1060, Y 68, Z −850
+- Anchor crystal — northeast: X −1000, Y 68, Z −850
+- Anchor crystal — southwest: X −1060, Y 68, Z −790
+- Anchor crystal — southeast: X −1000, Y 68, Z −790
+- Void Crown: X −1030, Y 64, Z −820
+- Exit portal (End): X 0, Y 64, Z 0
+
+The End's roads are void and wing. The stronghold door drops you on the obsidian platform at the world's broken heart; the exit portal stands at (0, 64, 0) beside it, the only door home. East, beyond the main island's rim at (320, 64, 300), the nearest outer island holds the first city, and the ship hung at its prow holds your wings. North-northwest across the void, the halfway rock breaks the long flight to the citadel — a black island ringed with chorus, four anchors at its corners, the crown burning in its pit.
+
+The Plan
+
+1. Pass the door. Bring your supplies to the stronghold at (812, 34, 213) and step through the portal. You stand on the obsidian platform at (0, 49, 0). Do not move until you have counted your rockets aloud: 18. That number is your entire road home. The exit portal glows at (0, 64, 0), waiting like a temptation — you are not going home yet. Face east.
+
+2. Bridge the narrows. Walk to the main island's eastern rim at (320, 64, 300). The nearest outer island carries the first city like a crown on a low plateau. The gap between the islands is narrow enough for stone — bridge it with your cobblestone, one block at a time, standing on the last block you placed, never jumping, never sprinting. Use no more than 40 blocks. The rest stay in your pack for the return.
+
+3. Climb the dead city. The white tower at (460, 90, 380) is home to shulkers now. Enter at ground level and climb floor by floor, torch the stairwell as you go — 8 torches for 8 turns. Shulkers float in the angles; kill them from range with your bow — two arrows each, sidestep their shots, and if the levitation hits you, crouch immediately to cancel it. There are four in the tower. Do not open the chests. The treasure is a hill the shadow will gladly bury you under.
+
+4. Steal the wings. The End ship hangs off the tower's prow at (462, 96, 382), tethered by a bridge of planks. Two shulkers guard it — one on the stern, one on the yardarm. Kill both from the bridge before you board: four arrows, no mercy. In the ship's bow, an item frame holds the elytra. Take it, equip it immediately, and place all 18 firework rockets on your hotbar. Step to the ship's rail and face north-northwest. The halfway rock waits at (−290, 64, −215). You are about to learn why the shadow chose this island.
+
+5. Learn the wind. A rocket is not a ladder; it is a breath. Jump from the rail, spread the elytra, and glide. When your speed sags, fire one rocket and pull up — the boost carries you forward, not up. Glide again, count to four, and decide. Never fire two rockets in a row; the second one is always the one you will need to live. Land on the halfway rock at (−290, 64, −215). Count your rockets. If fewer than 10 remain, drink the second slow-fall potion now and fly perfectly from this moment onward — there is no more waste left in you.
+
+6. Read the citadel. From the halfway rock, the shadow's island hangs in the dark: black with chorus, studded with pillars of obsidian. Four anchor crystals burn at the corners — northwest at (−1060, 68, −850), northeast at (−1000, 68, −850), southwest at (−1060, 68, −790), southeast at (−1000, 68, −790) — and one shulker squats on each pillar. At the center, over a pit of nothing, the Void Crown hovers, an end crystal the size of a wagon wheel, burning with a purple flame that does not flicker. While any anchor lives, the crown is warded: arrows will pass through it like light through glass. Land softly on the western ledge at (−1040, 64, −830). Do not wake the gargoyles until you are ready.
+
+7. Break the anchors. Work clockwise from the northwest corner. At each pillar: kill the shulker with two arrows — crouch as you draw, sidestep its volley — then shoot the anchor crystal once. It detonates; take cover behind the pillar's mass. The ward shudders and the crown's flame gutters. Four pillars, four shulkers, four explosions — 12 arrows in all, and not one to spare. If you miss, the golden apple and the healing potions are the price of carelessness. When the fourth anchor dies, the shadow knows. Six shadow-touched endermen rise from the island's rim and walk toward you. They do not blink, and they do not teleport away. Do not fight them.
+
+8. Break the crown. The moment the fourth anchor falls, drink the splash potion of Slow Falling, fire one rocket straight up, and sail out over the pit. The crown burns below you, unwarded at last. From the air, draw the bow and put one arrow into its heart. It does not detonate like the anchors — it splits, screams, and dies, guttering out over the void like a snuffed candle. The rift dies with it, and the sky above your world stays closed. Then turn west and fire a rocket before the endermen's reach finds you. Do not look back. You have unlocked a tomb.
+
+9. Fly the long way home. Home is not south; it is one flight to the halfway rock, one flight to the city, one bridge to the main island, one walk to the door. Boost, glide, count. At (−290, 64, −215), land, rest, eat the last cooked beef, and count again. From the halfway rock to the city is one more flight — land on the ship's rail or the tower's roof at (460, 90, 380). Reclaim your 40-block bridge across the narrows, walk the main island, and ignore the endermen that watch from the dark. Put torches where your feet need them. You are almost home.
+
+10. Pass the door. Two shadow-touched endermen stand guard at the exit portal at (0, 64, 0) — the shadow posted them at the only door home. Kill them with the netherite sword, shield up, or sprint past them; the portal is three blocks away. Step through. The End closes behind you like a held breath, and you emerge in the stronghold library at (812, 34, 213). Look up through the crack in the ceiling. The sky above spawn is clear. The moon has not yet filled. You brought the night home empty.
+
+Success Checklist
+
+- Stepped through the stronghold portal at (812, 34, 213) with all 18 rockets counted on the platform.
+- Bridged the narrows from (320, 64, 300) to the first city island using no more than 40 cobblestone.
+- Elytra stolen from the End ship at (462, 96, 382) and equipped before the first void flight.
+- All four anchor crystals destroyed at the citadel's corners — northwest, northeast, southwest, southeast — after their shulkers fell.
+- Void Crown broken at (−1030, 64, −820); its flame guttered out over the pit.
+- Returned through the exit portal at (0, 64, 0) before the moon waxed full.
+- View from the stronghold library at (812, 34, 213): the sky above the Beacon is clear — no rift, no tear, no falling star.
+
+Missionary Note
+
+The shadow built its last court out of nothing — no stone to tunnel, no burrow to hide in, no floor to stand on. It thought a court of empty air would be the one thing you could not build upon. But it forgot the oldest law of the missionary: light is not something you stand on, it is something you carry. And there are some loads that can only be carried in flight.
+
+You stole wings from a dead ship in a dead city and out-flew the dark with them. The void is the one floor that never lies — it shows you exactly how much you prepared, how many rockets you kept, how well you counted when the count mattered. The dark will always be bigger than you, missionary. It cannot be more careful than you. It cannot be more exact.
+
+The crown is broken and the moon filled on an empty sky. You have now beaten the deep, the Nether, and the void — and in each of them you left the same shape behind: a small, quiet act that made the world bigger. Wings, like faith, are only useful when you are willing to fall. You fell a thousand blocks today and called it a road.
+
+— Still commissioned. Still falling upward.
