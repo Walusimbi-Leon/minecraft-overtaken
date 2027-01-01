@@ -33,7 +33,7 @@
 
 **Minecraft Overtaken** is a full-length, expanded playable survival mission guide and missionary adventure written by **Walusimbi Leon** under the **SGSS Literary Collection**. Built for readers and players who love structured survival craft, exact `(X, Y, Z)` coordinates, deep lore, and steady encouragement, this expanded edition spans **30 missions across 6 escalating tiers** (Easy through Legendary) plus **Part VII: The Missionary's Field Companion**. It brings together the complete book manuscript, high-resolution marketing and audiobook artwork, YouTube upload metadata, and an automated four-part **Kokoro TTS** (`af_heart`, speed `0.85`, `128k`) audiobook video workflow.
 
-It is licensed under **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** — free to read, copy, and redistribute with credit to the author and without modification.
+It is licensed under [**Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)**](LICENSE) — free to read, copy, and redistribute with credit to the author and without modification.
 
 > **Independent Companion Guide Notice:** This is an independent, unofficial companion guide and playable mission log. It is not affiliated with, authorized, sponsored, or endorsed by Mojang Studios, Microsoft Corporation, or any company or organization mentioned in it.
 
