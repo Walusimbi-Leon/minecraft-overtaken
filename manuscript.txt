@@ -13,6 +13,142 @@ Your task is to take the world back — one mission at a time."*
 
 — from the Book of the First Light
 
+
+COPYRIGHT PAGE
+
+Minecraft Overtaken
+A Missionary's Guide to Reclaiming the Blocky World
+Expanded Edition
+
+By
+Walusimbi Leon
+
+First Expanded Edition
+Copyright © 2026 Walusimbi Leon
+
+This work is licensed under the Creative Commons Attribution-NoDerivatives
+4.0 International License (CC BY-ND 4.0). You are free to copy and
+redistribute the material in any medium or format, for any purpose,
+including commercially, provided you give appropriate credit to the
+author, provide a link to the license, and do not distribute modified
+versions. To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nd/4.0/
+
+Published by Walusimbi Leon
+
+NOT AFFILIATED WITH OR ENDORSED BY NOTICE
+This book is an independent, unofficial companion guide and playable
+mission log. It is not affiliated with, authorized, sponsored, or
+endorsed by Mojang Studios, Microsoft Corporation, or any company,
+organization, or person mentioned in it. Mojang Studios and Microsoft
+Corporation did not contribute to, review, or approve its contents.
+
+While every effort has been made to keep game mechanics, coordinates,
+and survival strategies accurate, Minecraft updates over time and the
+author makes no guarantee that every detail is complete or error-free.
+
+TRADEMARKS
+Minecraft and all related names, block terms, creature names, and marks
+mentioned in this book are the property of their respective owners and
+are used here for identification and informational purposes only. Their
+use does not imply any association with or endorsement by those owners.
+
+THIRD-PARTY MATERIAL
+This license applies only to the author's original text. Quotations,
+images, and other third-party material remain under their own
+copyrights and terms.
+
+Author page: https://www.amazon.com/author/walusimbileon
+
+
+TABLE OF CONTENTS
+
+FRONT MATTER
+- Copyright Page & Independent Notice
+- Table of Contents
+- Preface: A Note on How This Book Was Written
+- Foreword: Why the World Needs Builders
+- How to Use This Book
+- Reading the Coordinates
+- Chronicle of the Old Builders
+- Campaign Ladder — Six Tiers, Thirty Missions
+
+TIER I — EASY
+- Mission 1 — The First Foundation
+- Mission 2 — The Bread Basket
+- Mission 3 — The Lantern Road
+- Mission 4 — The Watchtower
+- Mission 5 — The First Descent
+
+TIER II — NORMAL
+- Mission 6 — The Underground Strongroom
+- Mission 7 — The Ironworks
+- Mission 8 — The Chasm Bridge
+- Mission 9 — The Gate to Ember
+- Mission 10 — The Redstone River
+
+TIER III — HARD
+- Mission 11 — The Stronghold Hunt
+- Mission 12 — The End
+- Mission 13 — The Sunken Palace
+- Mission 14 — The Floating City
+- Mission 15 — The Beacon of Overtaking
+- Epilogue — The Overtaking
+
+TIER IV — EXPERT
+- Mission 16 — The City That Listens
+- Mission 17 — The Trial That Never Ends
+- Mission 18 — The Bone Crown
+- Mission 19 — The Void Crown
+- Mission 20 — The Choir That Fell
+
+TIER V — NIGHTMARE
+- Mission 21 — The Black Beacon
+- Mission 22 — The Ember Crown
+- Mission 23 — The Song That Drowned
+- Mission 24 — The Ashen Citadel
+- Mission 25 — The Bedrock Chorus
+
+TIER VI — LEGENDARY
+- Mission 26 — The Frozen Archive
+- Mission 27 — The Swamp of Whispers
+- Mission 28 — The Badlands Foundry
+- Mission 29 — The Pale Garden Vigil
+- Mission 30 — The Crown of the Second Dawn
+- Epilogue II — Beyond the Second Dawn
+
+APPENDICES
+- Appendix A — Reading Coordinates
+- Appendix B — Master Coordinate Table (All 30 Missions)
+- Appendix C — Expanded Supplies Ledger
+- Appendix D — Ten Field Laws of the Missionary
+- Appendix E — Glossary of the Reclamation
+
+PART VII — THE MISSIONARY'S FIELD COMPANION
+- Companion Chapter 1 — Enchanting & Gear Progression (Tiers I–VI)
+- Companion Chapter 2 — Brewing & Potion Mastery
+- Companion Chapter 3 — Architecture of Light & Defense
+- Companion Chapter 4 — Reclaiming Worlds With Friends
+- Companion Chapter 5 — The Builder's Devotional: Ten Meditations Between Missions
+
+BACK MATTER
+- Bibliography & Reference Sources
+- About the Author
+- Also by the Author
+- Call to Action
+
+
+PREFACE — A NOTE ON HOW THIS BOOK WAS WRITTEN
+
+This book was written with the help of artificial intelligence. I used AI tools throughout the process, for brainstorming ideas, drafting passages, outlining missions, stress-testing coordinates, editing, and polishing the language, working alongside them the way a writer might work with an editor or a writing partner.
+
+The ideas, direction, and final decisions in these pages are mine. I chose what the book would be about, shaped its structure, and reviewed, rewrote, and approved every chapter before it reached you. Where the AI offered something that didn't fit, I changed it or left it out.
+
+I'm sharing this because I believe readers deserve to know how the books they read are made. AI is becoming part of how many creative works are produced, and I'd rather be open about it than leave you guessing. I hope what you find here is worth your time, however it came to be written.
+
+— Walusimbi Leon
+
+
 HOW TO USE THIS BOOK
 
 This is not a story you read. It is a mission log you complete.
@@ -91,15 +227,6 @@ Rule of thumb:
 The one exception: the Nether. Coordinates there are roughly one-eighth
 of the Overworld. This book gives you both sets when a mission crosses over.
 
-PREFACE — A NOTE ON HOW THIS BOOK WAS WRITTEN
-
-This expanded edition of Minecraft Overtaken was shaped the way every practical handbook in my library is built: slowly, deliberately, and in partnership with modern tools. I used AI tools to help brainstorm mission arcs, stress-test coordinate geometry, draft field expansions, and tighten prose, treating them the way an author works alongside an editor, a cartographer, and a drafting assistant.
-
-Every decision in these pages—the mission ladder, the missionary voice, the devotion to patience and light, the balance between survival craft and reflection, and every chapter that stayed in or got cut—was guided and approved by me. When a draft felt hollow or drifted from the spirit of the world, I reworked it or discarded it.
-
-Originally spanning under thirty thousand words across twenty-three missions, this expanded edition enriches the foundational campaign (Missions 1 through 15) with deeper reconnaissance, terrain discipline, failure recovery protocols, and missionary reflections; finishes Tier V (Nightmare) with Missions 24 and 25; opens an entire new sixth tier—Tier VI, Legendary (Missions 26 through 30)—across frozen archives, poisoned swamps, mesa mineshafts, silent pale gardens, and the twin summit beacons; and updates the Master Coordinate Table and Field Laws to serve builders past the fifty-thousand-word mark.
-
-— Walusimbi Leon
 
 FOREWORD — WHY THE WORLD NEEDS BUILDERS
 
@@ -3281,3 +3408,56 @@ Write the coordinates down clearly on oak plaques even if you already know the t
 No single beacon conquers an infinite world forever. When the summit tower finally blazes warm gold above clouds at (−4500, 214, 4500), look past its light toward the blue hills nobody has walked yet. Take a deep breath, tighten your boots, check your torches—and remember why you picked up the compass in the very first morning.
 
 The night is persistent. The builders are more persistent still. Go, and take the next world back.
+
+
+BIBLIOGRAPHY & REFERENCE SOURCES
+
+The coordinates, missions, lore, and reflections in Minecraft Overtaken are original creative works by Walusimbi Leon, built around publicly documented Minecraft: Java Edition survival mechanics. Reference sources consulted for game mechanics, block behavior, brewing formulas, enchantment limits, and creature traits include:
+
+- Minecraft Official Documentation & Release Notes (Mojang Studios) — https://www.minecraft.net/
+- The Minecraft Wiki (Community-maintained technical reference for Java Edition mechanics, world generation, smelting, redstone signal strength, potions, Pale Garden, and Trial Chambers) — https://minecraft.wiki/
+- Creative Commons Attribution-NoDerivatives 4.0 International License (CC BY-ND 4.0) — https://creativecommons.org/licenses/by-nd/4.0/
+
+Edition Note: Originally spanning under 30,000 words across twenty-three missions, this expanded edition enriches Missions 1–15, completes Tier V (Nightmare) with Missions 24–25, adds Tier VI (Legendary) with Missions 26–30, updates Appendices A–E for all thirty missions, and introduces Part VII: The Missionary's Field Companion alongside full front and back matter.
+
+
+ABOUT THE AUTHOR
+
+Walusimbi Leon is a software developer, self-publishing author, and the founder of SGSS. SGSS began as a self-help initiative for spiritual growth and has grown into a parent brand for Discord games, web and mobile apps, and entertainment media, including books, audiobooks, and songs.
+
+Walusimbi builds software that delivers engaging digital experiences to people around the world. He has self-published more than 10 books across multiple genres, including public domain works available for free reading and PDF download alongside his Amazon Kindle releases. He has also built and deployed more than 10 open-source web and mobile apps and games on GitHub.
+
+Walusimbi Leon
+Author · Developer · Founder, SGSS
+Amazon Author Page: amazon.com/author/walusimbileon
+GitHub: github.com/Walusimbi-Leon
+LinkedIn: linkedin.com/in/walusimbileon
+SGSS on LinkedIn: https://www.linkedin.com/company/sgss-org
+Join the community on Discord: discord.gg/sRdgEJmDwp
+
+
+ALSO BY WALUSIMBI LEON
+
+The Architect's Labyrinth
+https://www.amazon.com/dp/B0HRS67BV8
+
+The Life of Jeffrey Preston Bezos
+https://www.amazon.com/dp/B0HV516HSG
+
+
+THANK YOU FOR READING
+
+If you enjoyed this book, I'd be grateful if you left an honest review on Amazon. Even a sentence or two helps other readers find it, and I read every one.
+
+Want more? Find all my books on my Amazon Author Page, and follow me there to hear when new ones come out:
+https://amazon.com/author/walusimbileon
+
+Join the community. Talk about the book, share your thoughts, and hang out with other readers on Discord:
+https://discord.gg/sRdgEJmDwp
+
+Connect with me:
+GitHub: https://github.com/Walusimbi-Leon
+LinkedIn: https://linkedin.com/in/walusimbileon
+Instagram: https://www.instagram.com/walusimbi_leon
+
+— Walusimbi Leon

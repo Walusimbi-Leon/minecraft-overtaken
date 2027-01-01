@@ -1,3 +1,15 @@
+Copyright © 2026 Walusimbi Leon. Published by Walusimbi Leon. This work is
+licensed under CC BY-ND 4.0 — you may copy and redistribute it, including
+commercially, with credit to the author and a link to the license, but not
+in modified form.
+
+This is an independent, unofficial companion guide. It is not affiliated
+with, authorized, or endorsed by Mojang Studios, Microsoft Corporation, or
+any company or organization mentioned in it. Mojang Studios and Microsoft
+Corporation did not take part in or approve this work. It is based on
+publicly available sources.
+
+
 MISSION 25 — THE BEDROCK CHORUS
 
 Difficulty: Nightmare (Tier V Finale)
@@ -714,3 +726,56 @@ Write the coordinates down clearly on oak plaques even if you already know the t
 No single beacon conquers an infinite world forever. When the summit tower finally blazes warm gold above clouds at (−4500, 214, 4500), look past its light toward the blue hills nobody has walked yet. Take a deep breath, tighten your boots, check your torches—and remember why you picked up the compass in the very first morning.
 
 The night is persistent. The builders are more persistent still. Go, and take the next world back.
+
+
+BIBLIOGRAPHY & REFERENCE SOURCES
+
+The coordinates, missions, lore, and reflections in Minecraft Overtaken are original creative works by Walusimbi Leon, built around publicly documented Minecraft: Java Edition survival mechanics. Reference sources consulted for game mechanics, block behavior, brewing formulas, enchantment limits, and creature traits include:
+
+- Minecraft Official Documentation & Release Notes (Mojang Studios) — https://www.minecraft.net/
+- The Minecraft Wiki (Community-maintained technical reference for Java Edition mechanics, world generation, smelting, redstone signal strength, potions, Pale Garden, and Trial Chambers) — https://minecraft.wiki/
+- Creative Commons Attribution-NoDerivatives 4.0 International License (CC BY-ND 4.0) — https://creativecommons.org/licenses/by-nd/4.0/
+
+Edition Note: Originally spanning under 30,000 words across twenty-three missions, this expanded edition enriches Missions 1–15, completes Tier V (Nightmare) with Missions 24–25, adds Tier VI (Legendary) with Missions 26–30, updates Appendices A–E for all thirty missions, and introduces Part VII: The Missionary's Field Companion alongside full front and back matter.
+
+
+ABOUT THE AUTHOR
+
+Walusimbi Leon is a software developer, self-publishing author, and the founder of SGSS. SGSS began as a self-help initiative for spiritual growth and has grown into a parent brand for Discord games, web and mobile apps, and entertainment media, including books, audiobooks, and songs.
+
+Walusimbi builds software that delivers engaging digital experiences to people around the world. He has self-published more than 10 books across multiple genres, including public domain works available for free reading and PDF download alongside his Amazon Kindle releases. He has also built and deployed more than 10 open-source web and mobile apps and games on GitHub.
+
+Walusimbi Leon
+Author · Developer · Founder, SGSS
+Amazon Author Page: amazon.com/author/walusimbileon
+GitHub: github.com/Walusimbi-Leon
+LinkedIn: linkedin.com/in/walusimbileon
+SGSS on LinkedIn: https://www.linkedin.com/company/sgss-org
+Join the community on Discord: discord.gg/sRdgEJmDwp
+
+
+ALSO BY WALUSIMBI LEON
+
+The Architect's Labyrinth
+https://www.amazon.com/dp/B0HRS67BV8
+
+The Life of Jeffrey Preston Bezos
+https://www.amazon.com/dp/B0HV516HSG
+
+
+THANK YOU FOR READING
+
+If you enjoyed this book, I'd be grateful if you left an honest review on Amazon. Even a sentence or two helps other readers find it, and I read every one.
+
+Want more? Find all my books on my Amazon Author Page, and follow me there to hear when new ones come out:
+https://amazon.com/author/walusimbileon
+
+Join the community. Talk about the book, share your thoughts, and hang out with other readers on Discord:
+https://discord.gg/sRdgEJmDwp
+
+Connect with me:
+GitHub: https://github.com/Walusimbi-Leon
+LinkedIn: https://linkedin.com/in/walusimbileon
+Instagram: https://www.instagram.com/walusimbi_leon
+
+— Walusimbi Leon

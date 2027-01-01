@@ -1,4 +1,7 @@
 Minecraft Overtaken Audiobook, Part 4. By Walusimbi Leon.
+[PAUSE 0.6]
+Copyright 2026 Walusimbi Leon. Published by Walusimbi Leon. This work is licensed under Creative Commons Attribution No Derivatives 4.0. You may copy and redistribute it, including commercially, with credit to the author and a link to the license, but not in modified form. [PAUSE 0.4]
+This is an independent, unofficial companion guide. It is not affiliated with, authorized, or endorsed by Mojang Studios, Microsoft Corporation, or any company or organization mentioned in it. Mojang Studios and Microsoft Corporation did not take part in or approve this work. It is based on publicly available sources.
 [PAUSE 0.8]
 [PAUSE 0.8]
 MISSION 25, THE BEDROCK CHORUS.
@@ -643,3 +646,26 @@ Write the coordinates down clearly on oak plaques even if you already know the t
 10. On the Second Dawn.
 No single beacon conquers an infinite world forever. When the summit tower finally blazes warm gold above clouds at minus 4500, 214, 4500, look past its light toward the blue hills nobody has walked yet. Take a deep breath, tighten your boots, check your torches, and remember why you picked up the compass in the very first morning.
 The night is persistent. The builders are more persistent still. Go, and take the next world back.
+[PAUSE 0.8]
+Bibliography and Reference Sources.
+[PAUSE 0.4]
+The coordinates, missions, lore, and reflections in Minecraft Overtaken are original creative works by Walusimbi Leon, built around publicly documented Minecraft Java Edition survival mechanics. Reference sources include Minecraft Official Documentation and Release Notes by Mojang Studios, the community-maintained Minecraft Wiki for Java Edition mechanics, and the Creative Commons Attribution No Derivatives 4.0 International License.
+[PAUSE 0.8]
+About the Author.
+[PAUSE 0.4]
+Walusimbi Leon is a software developer, self-publishing author, and the founder of SGSS. SGSS began as a self-help initiative for spiritual growth and has grown into a parent brand for Discord games, web and mobile apps, and entertainment media, including books, audiobooks, and songs. Walusimbi builds software that delivers engaging digital experiences to people around the world. He has self-published more than 10 books across multiple genres, including public domain works available for free reading and PDF download alongside his Amazon Kindle releases. He has also built and deployed more than 10 open-source web and mobile apps and games on GitHub.
+Walusimbi Leon. Author, Developer, Founder of SGSS.
+Amazon Author Page: amazon dot com slash author slash walusimbileon.
+GitHub: github dot com slash Walusimbi Leon.
+LinkedIn: linkedin dot com slash in slash walusimbileon.
+Join the community on Discord: discord dot gg slash sRdgEJmDwp.
+[PAUSE 0.8]
+Also by Walusimbi Leon.
+[PAUSE 0.4]
+The Architect's Labyrinth, available on Amazon.
+The Life of Jeffrey Preston Bezos, available on Amazon.
+[PAUSE 0.8]
+Thank You for Reading.
+[PAUSE 0.4]
+If you enjoyed this book, I'd be grateful if you left an honest review on Amazon. Even a sentence or two helps other readers find it, and I read every one. Want more? Find all my books on my Amazon Author Page, and follow me there to hear when new ones come out. Join the community to talk about the book, share your thoughts, and hang out with other readers on Discord. Connect with me on GitHub, LinkedIn, and Instagram. Walusimbi Leon.
+

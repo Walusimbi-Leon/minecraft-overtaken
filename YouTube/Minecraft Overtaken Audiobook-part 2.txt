@@ -1,3 +1,15 @@
+Copyright © 2026 Walusimbi Leon. Published by Walusimbi Leon. This work is
+licensed under CC BY-ND 4.0 — you may copy and redistribute it, including
+commercially, with credit to the author and a link to the license, but not
+in modified form.
+
+This is an independent, unofficial companion guide. It is not affiliated
+with, authorized, or endorsed by Mojang Studios, Microsoft Corporation, or
+any company or organization mentioned in it. Mojang Studios and Microsoft
+Corporation did not take part in or approve this work. It is based on
+publicly available sources.
+
+
 MISSION 11 — THE STRONGHOLD HUNT
 
 Difficulty: Hard

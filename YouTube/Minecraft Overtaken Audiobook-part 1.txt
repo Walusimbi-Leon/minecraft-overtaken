@@ -1,3 +1,15 @@
+Copyright © 2026 Walusimbi Leon. Published by Walusimbi Leon. This work is
+licensed under CC BY-ND 4.0 — you may copy and redistribute it, including
+commercially, with credit to the author and a link to the license, but not
+in modified form.
+
+This is an independent, unofficial companion guide. It is not affiliated
+with, authorized, or endorsed by Mojang Studios, Microsoft Corporation, or
+any company or organization mentioned in it. Mojang Studios and Microsoft
+Corporation did not take part in or approve this work. It is based on
+publicly available sources.
+
+
 MINECRAFT OVERTAKEN
 
 A MISSIONARY'S GUIDE TO RECLAIMING THE BLOCKY WORLD
@@ -91,15 +103,17 @@ Rule of thumb:
 The one exception: the Nether. Coordinates there are roughly one-eighth
 of the Overworld. This book gives you both sets when a mission crosses over.
 
+
 PREFACE — A NOTE ON HOW THIS BOOK WAS WRITTEN
 
-This expanded edition of Minecraft Overtaken was shaped the way every practical handbook in my library is built: slowly, deliberately, and in partnership with modern tools. I used AI tools to help brainstorm mission arcs, stress-test coordinate geometry, draft field expansions, and tighten prose, treating them the way an author works alongside an editor, a cartographer, and a drafting assistant.
+This book was written with the help of artificial intelligence. I used AI tools throughout the process, for brainstorming ideas, drafting passages, outlining missions, stress-testing coordinates, editing, and polishing the language, working alongside them the way a writer might work with an editor or a writing partner.
 
-Every decision in these pages—the mission ladder, the missionary voice, the devotion to patience and light, the balance between survival craft and reflection, and every chapter that stayed in or got cut—was guided and approved by me. When a draft felt hollow or drifted from the spirit of the world, I reworked it or discarded it.
+The ideas, direction, and final decisions in these pages are mine. I chose what the book would be about, shaped its structure, and reviewed, rewrote, and approved every chapter before it reached you. Where the AI offered something that didn't fit, I changed it or left it out.
 
-Originally spanning under thirty thousand words across twenty-three missions, this expanded edition enriches the foundational campaign (Missions 1 through 15) with deeper reconnaissance, terrain discipline, failure recovery protocols, and missionary reflections; finishes Tier V (Nightmare) with Missions 24 and 25; opens an entire new sixth tier—Tier VI, Legendary (Missions 26 through 30)—across frozen archives, poisoned swamps, mesa mineshafts, silent pale gardens, and the twin summit beacons; and updates the Master Coordinate Table and Field Laws to serve builders past the fifty-thousand-word mark.
+I'm sharing this because I believe readers deserve to know how the books they read are made. AI is becoming part of how many creative works are produced, and I'd rather be open about it than leave you guessing. I hope what you find here is worth your time, however it came to be written.
 
 — Walusimbi Leon
+
 
 FOREWORD — WHY THE WORLD NEEDS BUILDERS
 
